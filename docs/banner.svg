@@ -1,0 +1,73 @@
+<svg viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGlow" cx="15%" cy="10%" r="70%">
+      <stop offset="0%" stop-color="#1a2a4a"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb454" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffb454" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bgGlow)"/>
+
+  <!-- faint grid -->
+  <g stroke="#223252" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="150" y1="0" x2="150" y2="300"/>
+    <line x1="300" y1="0" x2="300" y2="300"/>
+    <line x1="450" y1="0" x2="450" y2="300"/>
+    <line x1="900" y1="0" x2="900" y2="300"/>
+    <line x1="1050" y1="0" x2="1050" y2="300"/>
+  </g>
+
+  <!-- radar rings, right side -->
+  <g transform="translate(1000,150)">
+    <circle r="140" fill="url(#amberGlow)"/>
+    <circle r="110" fill="none" stroke="#ffb454" stroke-width="1" stroke-dasharray="5,5" opacity="0.6"/>
+    <circle r="70" fill="none" stroke="#4fd5e8" stroke-width="1" stroke-dasharray="3,4" opacity="0.5"/>
+    <circle r="4" fill="#4fd5e8"/>
+    <!-- drone glyph -->
+    <g transform="translate(35,-40) rotate(35)">
+      <line x1="0" y1="0" x2="-18" y2="-10" stroke="#e8eef7" stroke-width="2.5"/>
+      <line x1="0" y1="0" x2="18" y2="-10" stroke="#e8eef7" stroke-width="2.5"/>
+      <line x1="0" y1="0" x2="-18" y2="10" stroke="#e8eef7" stroke-width="2.5"/>
+      <line x1="0" y1="0" x2="18" y2="10" stroke="#e8eef7" stroke-width="2.5"/>
+      <ellipse cx="-18" cy="-10" rx="8" ry="8" fill="#ff5c5c" opacity="0.8"/>
+      <ellipse cx="18" cy="-10" rx="8" ry="8" fill="#5cffa0" opacity="0.8"/>
+      <ellipse cx="-18" cy="10" rx="8" ry="8" fill="#5cffa0" opacity="0.8"/>
+      <ellipse cx="18" cy="10" rx="8" ry="8" fill="#ff5c5c" opacity="0.8"/>
+      <ellipse cx="0" cy="0" rx="10" ry="6" fill="#e8eef7"/>
+    </g>
+  </g>
+
+  <!-- wordmark -->
+  <g transform="translate(70,110)">
+    <polygon points="0,-14 0,14 22,0" fill="#ffb454"/>
+    <text x="42" y="10" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace"
+          font-size="52" font-weight="700" letter-spacing="4" fill="#e8eef7">ROGUE ROTOR</text>
+  </g>
+  <text x="72" y="165" font-family="-apple-system, 'Segoe UI', Arial, sans-serif"
+        font-size="19" fill="#7c8aa5" letter-spacing="0.5">
+    A local, sandboxed drone-hacking training range
+  </text>
+
+  <!-- category chips -->
+  <g font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="1">
+    <rect x="72" y="205" width="150" height="28" rx="4" fill="none" stroke="#4fd5e8" opacity="0.5"/>
+    <text x="88" y="223" fill="#4fd5e8">MAVLINK</text>
+
+    <rect x="234" y="205" width="130" height="28" rx="4" fill="none" stroke="#5cffa0" opacity="0.5"/>
+    <text x="250" y="223" fill="#5cffa0">GPS SPOOF</text>
+
+    <rect x="376" y="205" width="110" height="28" rx="4" fill="none" stroke="#ffb454" opacity="0.5"/>
+    <text x="392" y="223" fill="#ffb454">WIFI</text>
+
+    <rect x="498" y="205" width="180" height="28" rx="4" fill="none" stroke="#ff5c5c" opacity="0.5"/>
+    <text x="514" y="223" fill="#ff5c5c">FIRMWARE TAMPER</text>
+  </g>
+</svg>

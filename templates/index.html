@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rogue Rotor :: Offensive Security Training</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">&#9650;</span>
+    <div class="brand-text">
+      <span class="brand-title">ROGUE ROTOR</span>
+      <span class="brand-sub">offensive security training &mdash; local sandbox</span>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <span class="pill vulns">VULNERABILITIES FOUND <strong id="vuln-count">0/8</strong></span>
+    <span class="pill safe">SANDBOXED &middot; NO RF &middot; NO HARDWARE</span>
+  </div>
+</header>
+
+<main id="menu-view">
+  <section class="intro">
+    <h1>Pick a scenario, breach the aircraft.</h1>
+    <p>Every target below is a simulated flight controller and radio link. Nothing here transmits, jams,
+       or touches real drone hardware &mdash; it's a safe range for practicing the logic behind real attacks.</p>
+  </section>
+
+  <div class="track-labels">
+    <span class="track-chip beginner">beginner track</span>
+    <span class="track-chip intermediate">intermediate track</span>
+  </div>
+
+  <div id="scenario-grid" class="grid"></div>
+</main>
+
+<main id="console-view" class="hidden">
+  <div class="console-toolbar">
+    <button id="back-btn" class="btn ghost">&larr; back to range</button>
+    <div class="console-title">
+      <span id="cv-title"></span>
+      <span id="cv-badge" class="badge"></span>
+    </div>
+    <div class="console-actions">
+      <button id="hint-btn" class="btn ghost">hint</button>
+      <button id="reset-btn" class="btn ghost danger">reset scenario</button>
+    </div>
+  </div>
+
+  <div class="console-grid">
+    <section class="panel briefing-panel">
+      <h3>Briefing</h3>
+      <p id="cv-briefing"></p>
+      <h3>Objective</h3>
+      <p id="cv-objective" class="objective"></p>
+      <div id="hint-box" class="hint-box hidden"></div>
+    </section>
+
+    <section class="panel flight-panel">
+      <div class="flight-wrap">
+        <canvas id="flight-canvas"></canvas>
+
+        <div class="hud-overlay">
+          <div class="hud-corner hud-top-left">
+            <div class="hud-row"><span class="hud-label">LINK</span><span id="hud-link" class="hud-val">NO LINK</span></div>
+            <div class="hud-row"><span class="hud-label">MODE</span><span id="hud-mode" class="hud-val">STABILIZE</span></div>
+            <div class="hud-row"><span class="hud-label">ARMED</span><span id="hud-armed" class="hud-val">NO</span></div>
+          </div>
+          <div class="hud-corner hud-top-right">
+            <div class="hud-row"><span class="hud-label">BATT</span><span id="hud-batt" class="hud-val">100%</span></div>
+            <div class="hud-row"><span class="hud-label">SPD</span><span id="hud-speed" class="hud-val">0.0 m/s</span></div>
+            <div class="hud-row"><span class="hud-label">HDG</span><span id="hud-heading" class="hud-val">000\u00b0</span></div>
+          </div>
+          <div class="hud-corner hud-bottom-left">
+            <div class="hud-row"><span class="hud-label">ALT</span><span id="hud-alt" class="hud-val">0.0m</span></div>
+          </div>
+          <div class="hud-corner hud-bottom-right">
+            <div class="hud-row"><span class="hud-label">FENCE</span><span id="hud-fence" class="hud-val">150m</span></div>
+          </div>
+          <div id="hud-banner" class="hud-banner hidden"></div>
+        </div>
+
+        <div id="fx-static" class="fx-layer fx-static hidden"></div>
+        <div id="fx-alarm" class="fx-layer fx-alarm hidden"></div>
+        <div id="fx-freeze" class="fx-layer fx-freeze hidden"></div>
+      </div>
+    </section>
+
+    <section class="side-col">
+      <section class="panel radar-panel">
+        <h3>Tactical Map</h3>
+        <div class="hud-wrap radar-wrap">
+          <svg id="hud-svg" viewBox="0 0 300 300" width="100%" height="100%"></svg>
+        </div>
+        <div id="status-lines" class="status-lines"></div>
+      </section>
+
+      <section class="panel term-panel">
+        <h3>Attack Console</h3>
+        <div id="term-output" class="term-output"></div>
+        <form id="term-form" class="term-input-row">
+          <span class="prompt">$</span>
+          <input id="term-input" type="text" autocomplete="off" spellcheck="false" placeholder="type a command... (try: help)">
+        </form>
+      </section>
+    </section>
+  </div>
+
+  <div id="success-overlay" class="success-overlay hidden">
+    <div class="success-card">
+      <div class="success-glyph">&#10003;</div>
+      <div class="success-title">Objective complete</div>
+      <div id="success-detail" class="success-detail"></div>
+      <div class="success-actions">
+        <button id="success-replay" class="btn ghost">run it again</button>
+        <button id="success-next" class="btn primary">back to range</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

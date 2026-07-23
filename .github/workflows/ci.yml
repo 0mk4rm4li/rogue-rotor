@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  sanity-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Python syntax check
+        run: python -m py_compile app.py scenarios.py
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: JS syntax check
+        run: node --check static/app.js
+
+      - name: Smoke-test the app boots
+        run: |
+          python app.py &
+          sleep 2
+          curl -sf http://localhost:5000/api/scenarios | python -c "import json,sys; d=json.load(sys.stdin); assert len(d) == 8; print(f'{len(d)} scenarios OK')"

@@ -1,0 +1,9 @@
+services:
+  drone-range:
+    build: .
+    container_name: drone-hack-range
+    ports:
+      - "5000:5000"
+    environment:
+      - SECRET_KEY=change-this-for-multi-user-classrooms
+    restart: unless-stopped
