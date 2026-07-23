@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/&lt;your-username&gt;/rogue-rotor/actions"><img src="https://github.com/&lt;your-username&gt;/rogue-rotor/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/&lt;your-username&gt;/rogue-rotor/actions">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-3.12-blue.svg">
   <img alt="Docker" src="https://img.shields.io/badge/docker-ready-2496ED.svg">
