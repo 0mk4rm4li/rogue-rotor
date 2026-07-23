@@ -68,7 +68,7 @@ hardware or airspace.
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/rogue-rotor.git
+git clone https://github.com/0mk4rm4li/rogue-rotor.git
 cd rogue-rotor
 docker compose up --build
 ```
