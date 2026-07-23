@@ -139,12 +139,15 @@ progress, so every learner gets an isolated, resettable sandbox.
 
 1. Start with the beginner track (no-auth targets) to build intuition for
    *why* authentication, input validation, and signed updates matter.
-2. Move to the intermediate track, which chains 2–4 real steps (sniff →
+   
+3. Move to the intermediate track, which chains 2–4 real steps (sniff →
    authenticate → exploit; deauth → capture → crack → connect) — closer
    to how a real assessment plays out.
-3. Use the hint button sparingly — one new hint per click, never the full
+   
+5. Use the hint button sparingly — one new hint per click, never the full
    solution.
-4. Pair each scenario with a short discussion of the real-world
+   
+7. Pair each scenario with a short discussion of the real-world
    mitigation (MAVLink signing, GPS cross-checks/RAIM, WPA2/3 with strong
    passphrases, signed firmware). The range shows the vulnerability; the
    learning goal is the fix.
@@ -159,11 +162,14 @@ every scenario, so consider how/when you share it with your class.
       vulnerability proxy, attacked with real tools (MAVProxy, pymavlink)
       instead of the built-in console — prototyped, not yet merged, due
       to the added multi-container/networking complexity.
+  
       Reachable over SSH from your own machine or a bundled attacker box.
-2.    Additional scenarios per category (see the reserved slots in the
+3.    Additional scenarios per category (see the reserved slots in the
       table above — contributions welcome).
-3.    Optional persistent leaderboard for classroom/CTF-style use.
-4.    Localization for scenario briefings/hints.
+  
+5.    Optional persistent leaderboard for classroom/CTF-style use.
+  
+6.    Localization for scenario briefings/hints.
 
 Have an idea or want to tackle one of these? Open an issue before
 starting a big PR so we can align on approach.
@@ -171,23 +177,23 @@ starting a big PR so we can align on approach.
 ## Future Updates
 
 ### Near-term (v1.x)
-1.    Fill the two reserved scenario slots (Telemetry intermediate,
+- [ ] Fill the two reserved scenario slots (Telemetry intermediate,
       Firmware beginner) so every category has both tracks.
-2.    Randomize more per-session (currently the WiFi password and
+- [ ] Randomize more per-session (currently the WiFi password and
       MAVLink geofence are fixed — randomizing them makes repeat
       attempts and multi-student use less "everyone knows the answer
       already").
-3.    Completion summary/certificate export at the end of a session.
+- [ ] Completion summary/certificate export at the end of a session.
 
 ### Defender mode
 Right now the range is 100% attacker-only. This is probably the single
 most valuable addition:
-1.    A "blue team" toggle panel — turn on MAVLink signing, geofence
+- [ ] A "blue team" toggle panel — turn on MAVLink signing, geofence
       validation, WPA2 strength, signature-checked firmware — then
       re-run the *same* attack and watch it fail. Closes the loop the
       Ethics & Safety section already promises instead of just
       asserting it.
-2.    A live simulated log/IDS feed where the exercise is "identify
+- [ ] A live simulated log/IDS feed where the exercise is "identify
       which attack is happening" rather than "perform the attack."
 
 ### Real-protocol mode
