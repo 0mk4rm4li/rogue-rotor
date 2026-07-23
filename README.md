@@ -155,15 +155,15 @@ every scenario, so consider how/when you share it with your class.
 
 ## Roadmap
 
-- **  Real-protocol mode: a real ArduPilot SITL target behind a custom
+- **Real-protocol mode: a real ArduPilot SITL target behind a custom
       vulnerability proxy, attacked with real tools (MAVProxy, pymavlink)
       instead of the built-in console — prototyped, not yet merged, due
       to the added multi-container/networking complexity.
       Reachable over SSH from your own machine or a bundled attacker box.
-- **  Additional scenarios per category (see the reserved slots in the
+- **Additional scenarios per category (see the reserved slots in the
       table above — contributions welcome).
-- **  Optional persistent leaderboard for classroom/CTF-style use.
-- **  Localization for scenario briefings/hints.
+- **Optional persistent leaderboard for classroom/CTF-style use.
+- **Localization for scenario briefings/hints.
 
 Have an idea or want to tackle one of these? Open an issue before
 starting a big PR so we can align on approach.
