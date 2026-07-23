@@ -21,6 +21,7 @@
 ## Contents
 
 - [Why this exists](#why-this-exists)
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Quick start](#quick-start)
 - [Scenarios](#scenarios)
@@ -39,6 +40,22 @@ or safely run. Rogue Rotor is neither — it's a live, real-time simulated
 target you can actually attack, learn from, and reset, entirely on your
 own machine, with nothing that transmits, jams, or touches real drone
 hardware or airspace.
+
+## Screenshots
+
+**The range dashboard** — pick a scenario, see the vulnerabilities-found
+scoreboard tick up as you clear them:
+
+<p align="center">
+  <img src="docs/screenshots/dashboard-menu.png" alt="Rogue Rotor scenario menu" width="100%">
+</p>
+
+**Inside a scenario** — live FPV flight view, tactical radar, and the
+attack console side by side:
+
+<p align="center">
+  <img src="docs/screenshots/cyber-range-console.png" alt="Rogue Rotor live scenario console" width="100%">
+</p>
 
 ## Features
 
@@ -131,6 +148,10 @@ progress, so every learner gets an isolated, resettable sandbox.
    mitigation (MAVLink signing, GPS cross-checks/RAIM, WPA2/3 with strong
    passphrases, signed firmware). The range shows the vulnerability; the
    learning goal is the fix.
+
+A full, verified [Solutions Guide](docs/SOLUTIONS.md) is included for
+instructors and for students who get stuck — it contains spoilers for
+every scenario, so consider how/when you share it with your class.
 
 ## Roadmap
 
