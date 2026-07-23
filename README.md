@@ -155,15 +155,15 @@ every scenario, so consider how/when you share it with your class.
 
 ## Roadmap
 
--     Real-protocol mode: a real ArduPilot SITL target behind a custom
+1.    Real-protocol mode: a real ArduPilot SITL target behind a custom
       vulnerability proxy, attacked with real tools (MAVProxy, pymavlink)
       instead of the built-in console — prototyped, not yet merged, due
       to the added multi-container/networking complexity.
       Reachable over SSH from your own machine or a bundled attacker box.
--     Additional scenarios per category (see the reserved slots in the
+2.    Additional scenarios per category (see the reserved slots in the
       table above — contributions welcome).
--     Optional persistent leaderboard for classroom/CTF-style use.
--     Localization for scenario briefings/hints.
+3.    Optional persistent leaderboard for classroom/CTF-style use.
+4.    Localization for scenario briefings/hints.
 
 Have an idea or want to tackle one of these? Open an issue before
 starting a big PR so we can align on approach.
@@ -171,23 +171,23 @@ starting a big PR so we can align on approach.
 ## Future Updates
 
 ### Near-term (v1.x)
--     Fill the two reserved scenario slots (Telemetry intermediate,
+1.    Fill the two reserved scenario slots (Telemetry intermediate,
       Firmware beginner) so every category has both tracks.
--     Randomize more per-session (currently the WiFi password and
+2.    Randomize more per-session (currently the WiFi password and
       MAVLink geofence are fixed — randomizing them makes repeat
       attempts and multi-student use less "everyone knows the answer
       already").
--     Completion summary/certificate export at the end of a session.
+3.    Completion summary/certificate export at the end of a session.
 
 ### Defender mode
 Right now the range is 100% attacker-only. This is probably the single
 most valuable addition:
--     A "blue team" toggle panel — turn on MAVLink signing, geofence
+1.    A "blue team" toggle panel — turn on MAVLink signing, geofence
       validation, WPA2 strength, signature-checked firmware — then
       re-run the *same* attack and watch it fail. Closes the loop the
       Ethics & Safety section already promises instead of just
       asserting it.
--     A live simulated log/IDS feed where the exercise is "identify
+2.    A live simulated log/IDS feed where the exercise is "identify
       which attack is happening" rather than "perform the attack."
 
 ### Real-protocol mode
