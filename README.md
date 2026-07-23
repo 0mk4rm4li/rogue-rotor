@@ -41,7 +41,7 @@ target you can actually attack, learn from, and reset, entirely on your
 own machine, with nothing that transmits, jams, or touches real drone
 hardware or airspace.
 
-## Screenshots
+## Overview
 
 **The range dashboard** — pick a scenario, see the vulnerabilities-found
 scoreboard tick up as you clear them:
