@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/&lt;your-username&gt;/rogue-rotor/actions"><img alt="CI" src="https://github.com/&lt;your-username&gt;/rogue-rotor/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/&lt;your-username&gt;/rogue-rotor/actions">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-3.12-blue.svg">
   <img alt="Docker" src="https://img.shields.io/badge/docker-ready-2496ED.svg">
@@ -85,7 +85,7 @@ attack console side by side:
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/rogue-rotor.git
+git clone https://github.com/0mk4rm4li/rogue-rotor.git
 cd rogue-rotor
 docker compose up --build
 ```
